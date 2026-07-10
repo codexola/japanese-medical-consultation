@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build",
+  "regions": ["hnd1"],
+  "env": {
+    "NEXT_PUBLIC_API_URL": "/api",
+    "BACKEND_URL": "http://103.179.45.111:8000"
+  }
+}
